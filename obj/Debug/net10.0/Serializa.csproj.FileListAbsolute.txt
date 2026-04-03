@@ -1,0 +1,15 @@
+C:\Users\User\source\repos\Serializa\Serializa\bin\Debug\net10.0\Serializa.exe
+C:\Users\User\source\repos\Serializa\Serializa\bin\Debug\net10.0\Serializa.deps.json
+C:\Users\User\source\repos\Serializa\Serializa\bin\Debug\net10.0\Serializa.runtimeconfig.json
+C:\Users\User\source\repos\Serializa\Serializa\bin\Debug\net10.0\Serializa.dll
+C:\Users\User\source\repos\Serializa\Serializa\bin\Debug\net10.0\Serializa.pdb
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.AssemblyInfo.cs
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.sourcelink.json
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.dll
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\refint\Serializa.dll
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.pdb
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\Serializa.genruntimeconfig.cache
+C:\Users\User\source\repos\Serializa\Serializa\obj\Debug\net10.0\ref\Serializa.dll
